@@ -105,6 +105,7 @@
     height: 40px;
     font-size: 17px;
     padding: 0 8px;
+    border-radius: 10px;
 }
 
 .category-create textarea {
@@ -112,4 +113,5 @@
     font-size: 17px;
     padding: 8px;
     resize: none;
+    border-radius: 10px;
 }

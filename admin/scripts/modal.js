@@ -4,11 +4,11 @@ function openModal(htmlCode) {
     const newModal = document.createElement("div")
     newModal.id = "modal"
 
-    newModal.innerHTML =
+    newModal.innerHTML = `
         <div class="modal-box">
             ${htmlCode}
             <button class="modal-close">❌</button>
-        </div>
+        </div>`
 
 
     newModal.setAttribute("style", `
@@ -16,20 +16,20 @@ function openModal(htmlCode) {
     top: 0;
     left: 0;
     height: 100dvh;
-    width: 100 %;
+    width: 100%;
     background: rgba(0, 0, 0, 0.514);
     display: flex;
-    align - items: center;
-    justify - content: center;`
+    align-items: center;
+    justify-content: center;`
     )
 
     const modalBox = newModal.querySelector(".modal-box")
     modalBox.setAttribute("style", `
         height: fit - content;
-    width: 100 %;
-    max - width: 480px;
+    width: 100%;
+    max-width: 480px;
     padding: 20px;
-    border - radius: 15px;
+    border-radius: 15px;
     background: white;
     position: relative;`
     )
@@ -40,7 +40,7 @@ function openModal(htmlCode) {
 
     btnClose.setAttribute("style", `
         background: none;
-    min - width: 0;
+    min-width: 0;
     height: 28px;
     padding: 0;
     border: none;
